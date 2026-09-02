@@ -1,0 +1,18 @@
+ext {
+    projectConfiguration = [
+            compileSdk       : 33,
+            buildToolsVersion: "34.0.0",
+            applicationId    : "com.rkkalyan.android",
+            minSdk           : 21,
+            targetSdk        : 33,
+            versionCode      : 1,
+            versionName      : "1.0"
+    ]
+
+    debugServer = [
+            devBaseUrl: "\"https://zixisoft.com/matka-new/api/\"",
+    ]
+    releaseServer = [
+            prodBaseUrl: "\"https://zixisoft.com/matka-new/api/\"",
+    ]
+}

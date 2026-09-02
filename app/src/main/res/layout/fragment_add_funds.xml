@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragmentProfile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <RelativeLayout
+            android:id="@+id/contentConstraintLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_18sdp">
+
+
+            <TextView
+                android:id="@+id/bidDigitTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_25sdp"
+                android:layout_weight="1"
+                android:drawablePadding="@dimen/_4sdp"
+                android:gravity="center_vertical"
+                android:letterSpacing="0"
+                android:text="Enter Amount to Deposit "
+                android:textAppearance="@style/MediumFont15"
+                android:textColor="@color/colorHint"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/bidDigitTextInputLayout"
+                style="@style/TextInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/bidDigitTextView"
+                android:hint=""
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="0dp"
+                android:textColorHint="#b1b1b1"
+                app:endIconCheckable="true"
+                app:endIconMode="clear_text"
+                app:errorEnabled="false"
+                app:errorIconDrawable="@null"
+                app:hintTextColor="#b1b1b1"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/bidDigitTextView">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/bidDigitTextInputEditText"
+                    style="@style/TextInputEditText"
+                    android:imeOptions="actionDone"
+                    android:importantForAutofill="no"
+                    android:includeFontPadding="false"
+                    android:inputType="number"
+                    android:lineSpacingExtra="0dp"
+                    android:maxLines="1"
+                    android:singleLine="true"
+                    android:textAppearance="@style/MediumFont14"
+                    android:textColor="@color/colorHeadingTextView" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <!--<RadioGroup
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:elevation="@dimen/_30sdp"
+                android:layout_below="@+id/bidDigitTextInputLayout"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/bidDigitTextInputLayout">
+
+                <RadioButton
+                    android:id="@+id/radioButtonGPay1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp" />
+
+                <RadioButton
+                    android:id="@+id/radioButtonGPay2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp" />
+
+                <RadioButton
+                    android:id="@+id/radioButtonGPay3"
+                    android:layout_width="wrap_content"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp" />
+
+                <RadioButton
+                    android:id="@+id/radioButtonGPay4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:layout_marginStart="@dimen/_6sdp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp" />
+            </RadioGroup>-->
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/materialCardViewGPay"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_below="@+id/bidDigitTextInputLayout"
+                android:layout_marginTop="@dimen/_15sdp"
+                app:cardBackgroundColor="@color/wallet_color_one"
+                app:cardCornerRadius="1dp"
+                app:cardElevation="0dp"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/bidDigitTextInputLayout">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:id="@+id/viewGPay"
+                        android:layout_width="@dimen/_2sdp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/colorSecondary" />
+
+                    <RadioButton
+                        android:id="@+id/radioButtonGPay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/_6sdp"
+                        android:checked="true"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="GPay"
+                        android:textAppearance="@style/MediumFont16"
+                        android:textColor="@color/black" />
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/_12sdp"
+                        android:src="@drawable/ic_googl_pay_image" />
+                </RelativeLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/materialCardViewPhonePay"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_below="@+id/materialCardViewGPay"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:cardBackgroundColor="@color/wallet_color_two"
+                app:cardCornerRadius="1dp"
+                app:cardElevation="0dp"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/materialCardViewGPay">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:id="@+id/viewPhonePay"
+                        android:layout_width="@dimen/_2sdp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/view_color" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="PhonePe"
+                        android:textAppearance="@style/MediumFont16"
+                        android:textColor="@color/black" />
+
+                    <RadioButton
+                        android:id="@+id/radioButtonPhonePay"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/_6sdp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/_12sdp"
+                        android:padding="@dimen/_3sdp"
+                        android:src="@drawable/ic_phone_pay_image" />
+                </RelativeLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/materialCardViewPaytm"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_below="@+id/materialCardViewPhonePay"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:cardBackgroundColor="#F2F2F2"
+                app:cardCornerRadius="1dp"
+                app:cardElevation="0dp"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/materialCardViewPhonePay">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:id="@+id/viewPaytm"
+                        android:layout_width="@dimen/_2sdp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/view_color" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="Paytm"
+                        android:textAppearance="@style/MediumFont16"
+                        android:textColor="@color/black" />
+
+                    <RadioButton
+                        android:id="@+id/radioButtonPayTm"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/_6sdp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/_12sdp"
+                        android:src="@drawable/ic_paytm_image" />
+                </RelativeLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/materialCardViewUpi"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_35sdp"
+                android:layout_below="@+id/materialCardViewPaytm"
+                android:layout_marginTop="@dimen/_8sdp"
+                app:cardBackgroundColor="#F2F2F2"
+                app:cardCornerRadius="1dp"
+                app:cardElevation="0dp"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/materialCardViewPaytm">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <View
+                        android:id="@+id/viewUpi"
+                        android:layout_width="@dimen/_2sdp"
+                        android:layout_height="wrap_content"
+                        android:background="@color/view_color" />
+
+                    <RadioButton
+                        android:id="@+id/radioButtonUpi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerVertical="true"
+                        android:layout_marginStart="@dimen/_6sdp"
+                        android:minWidth="0dp"
+                        android:minHeight="0dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="BHIM"
+                        android:textAppearance="@style/MediumFont16"
+                        android:textColor="@color/black" />
+
+                    <ImageView
+                        android:layout_width="@dimen/_30sdp"
+                        android:layout_height="@dimen/_30sdp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginEnd="@dimen/_12sdp"
+                        android:src="@drawable/ic_upi_image" />
+                </RelativeLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/updateMaterialButton"
+                style="@style/UnElevatedFilledButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/materialCardViewUpi"
+                android:layout_marginTop="@dimen/_30sdp"
+                android:layout_marginBottom="@dimen/_20sdp"
+                android:text="@string/add_balance"
+                android:textAppearance="@style/MediumFont18"
+                app:layout_constraintEnd_toEndOf="@id/guidelineVerticalEnd"
+                app:layout_constraintStart_toStartOf="@id/guidelineVerticalStart"
+                app:layout_constraintTop_toBottomOf="@+id/materialCardViewUpi" />
+
+            <LinearLayout
+                android:id="@+id/linearLayoutCalender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:orientation="horizontal"
+                android:weightSum="2"
+                android:visibility="gone"
+                android:layout_below="@+id/updateMaterialButton">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/_8sdp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/mobileNumberTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:letterSpacing="0"
+                        android:text="@string/start_date"
+                        android:textAppearance="@style/MediumFont14"
+                        android:textColor="@color/opt_color" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/userNameTextInputLayout"
+                        style="@style/TextInputLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:includeFontPadding="false"
+                        android:lineSpacingExtra="0dp"
+                        android:textColorHint="#b1b1b1"
+                        app:endIconCheckable="true"
+                        app:endIconMode="clear_text"
+                        app:errorEnabled="false"
+                        app:errorIconDrawable="@null"
+                        app:hintTextColor="#b1b1b1"
+                        app:startIconDrawable="@drawable/ic_calender"
+                        app:startIconTint="@color/colorSecondary">
+
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/userNameTextInputEditText"
+                            style="@style/TextInputEditText"
+                            android:focusable="false"
+                            android:imeOptions="actionDone"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:inputType="text"
+                            android:lineSpacingExtra="0dp"
+                            android:textAppearance="@style/MediumFont12"
+                            android:textColor="@color/colorHeadingTextView" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/endDateTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_5sdp"
+                        android:gravity="center_vertical"
+                        android:letterSpacing="0"
+                        android:text="@string/end_date"
+                        android:textAppearance="@style/MediumFont14"
+                        android:textColor="@color/opt_color" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/emailTextInputLayout"
+                        style="@style/TextInputLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:includeFontPadding="false"
+                        android:lineSpacingExtra="0dp"
+                        android:textColorHint="#b1b1b1"
+                        app:endIconCheckable="true"
+                        app:endIconMode="clear_text"
+                        app:errorEnabled="false"
+                        app:errorIconDrawable="@null"
+                        app:hintTextColor="#b1b1b1"
+                        app:startIconDrawable="@drawable/ic_calender"
+                        app:startIconTint="@color/colorSecondary">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/emailTextInputEditText"
+                            style="@style/TextInputEditText"
+                            android:focusable="false"
+                            android:imeOptions="actionDone"
+                            android:importantForAutofill="no"
+                            android:includeFontPadding="false"
+                            android:lineSpacingExtra="0dp"
+                            android:textAppearance="@style/MediumFont12"
+                            android:textColor="@color/colorHeadingTextView" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/updateMaterialButton2"
+                style="@style/UnElevatedFilledButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/linearLayoutCalender"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:text="Submit"
+                android:visibility="gone"
+                android:textAppearance="@style/MediumFont18" />
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/bidHistoryRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/updateMaterialButton2"
+ />
+
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="@dimen/_8sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_end="@dimen/_30sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="@dimen/_18sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalEnd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_end="@dimen/_18sdp" />
+
+            <ImageView
+                android:id="@+id/upiQR"
+                android:layout_width="match_parent"
+                android:src="@drawable/upi_qr"
+                android:scaleType="fitCenter"
+                android:layout_below="@+id/updateMaterialButton2"
+                android:layout_height="@dimen/_300sdp"/>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <include
+        android:id="@+id/progressDialog"
+        layout="@layout/please_wait_progress_bar" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

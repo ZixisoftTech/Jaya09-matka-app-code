@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
+
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:windowEnterTransition">@android:transition/slide_right</item>
+        <item name="android:windowExitTransition">@android:transition/slide_left</item>
+
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+        <item name="android:windowBackground">@color/colorWindowBackground</item>
+
+        <!--After 5.0, you can set the color of the status bar-->
+        <item name="android:statusBarColor">@color/colorStatusBar</item>
+        <!--After 6.0, you can set the Dark & Light mode for statusBar text black (true) or white (false)-->
+        <item name="android:windowLightStatusBar">@bool/is_light_status_bar</item>
+        <item name="toolbarStyle">@style/ActionBar</item>
+
+        <!--After 5.0, you can set the color of the navigation bar (back, home, minimize)-->
+        <item name="android:navigationBarColor">@color/colorNavBar</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="drawerArrowStyle">@style/DrawerArrowStyleBlack</item>
+    </style>
+
+    <!-- Default ActionBar & Toolbar styles -->
+    <style name="ActionBar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="titleTextColor">@color/colorToolbarTitle</item>
+        <item name="subtitleTextColor">@color/colorToolbarSubTitle</item>
+        <item name="titleTextAppearance">@style/BoldFont14</item>
+        <item name="subtitleTextAppearance">@style/RegularFont12</item>
+        <item name="android:background">@color/colorToolbarBackground</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="AppTheme.NoActionBar.DrawerArrowToggle">
+        <item name="drawerArrowStyle">@style/DrawerArrowStyleBlack</item>
+    </style>
+
+    <!-- Style for the navigation drawer icon -->
+    <style name="DrawerArrowStyleBlack" parent="Widget.AppCompat.DrawerArrowToggle">
+        <!-- The drawing color for the bars -->
+        <item name="color">@color/colorHamburger</item>
+        <!--The size of the bars when they are parallel to each other-->
+        <item name="barLength">@dimen/_24sdp</item>
+        <!--The max gap between the bars when they are parallel to each other-->
+        <item name="gapBetweenBars">@dimen/_4sdp</item>
+        <!--The thickness (stroke size) for the bar paint-->
+        <item name="thickness">@dimen/_2sdp</item>
+        <!--Whether bars should rotate or not during transition-->
+        <item name="spinBars">true</item>
+        <!-- The length of the shaft when formed to make an arrow -->
+        <item name="arrowShaftLength">@dimen/_24sdp</item>
+        <!-- The length of the arrow head when formed to make an arrow -->
+        <item name="arrowHeadLength">@dimen/_8sdp</item>
+    </style>
+
+    <style name="TranslucentBarTheme" parent="AppTheme.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <style name="ColorTranslucentBarTheme" parent="AppTheme.NoActionBar">
+        <item name="android:statusBarColor">@color/colorStatusBar</item>
+        <item name="android:navigationBarColor">@color/colorNavBar</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+
+    <style name="StatusBarTransparentTheme" parent="AppTheme.NoActionBar">
+        <item name="android:statusBarColor">@color/colorStatusBar</item>
+        <item name="android:navigationBarColor">@color/colorNavBar</item>
+        <item name="android:windowTranslucentStatus">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+</resources>

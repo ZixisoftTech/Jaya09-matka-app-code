@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.rkkalyan.app.ui.home.fragment.home.view.HomeFragment"
+        android:label=""
+        tools:layout="@layout/fragment_home">
+        <!--     <action
+                 android:id="@+id/nav_home_to_nav_add_fund"
+                 app:destination="@+id/nav_add_fund" />
+             <action
+                 android:id="@+id/nav_home_to_fragment_withdraw_fund"
+                 app:destination="@+id/fragment_withdraw_fund" />-->
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.rkkalyan.app.ui.home.fragment.profile.view.ProfileFragment"
+        android:label="My Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_change_password"
+        android:name="com.rkkalyan.app.ui.home.fragment.changepassword.view.ChangePasswordFragment"
+        android:label="Change Password"
+        tools:layout="@layout/fragment_change_password" />
+    <fragment
+        android:id="@+id/nav_withdraw_fund"
+        android:name="com.rkkalyan.app.ui.home.fragment.withdrawfund.view.WithdrawFundFragment"
+        android:label="Withdraw Point"
+        tools:layout="@layout/fragment_withdraw_fund" />
+    <fragment
+        android:id="@+id/nav_add_fund_history"
+        android:name="com.rkkalyan.app.ui.home.fragment.addfundhistory.view.AddFundHistoryFragment"
+        android:label="Bid History"
+        tools:layout="@layout/fragment_add_fund_history" />
+    <fragment
+        android:id="@+id/nav_withdraw_fund_history"
+        android:name="com.rkkalyan.app.ui.home.fragment.withdrawfundhistory.view.WithdrawFundHistoryFragment"
+        android:label="Win History"
+        tools:layout="@layout/fragment_withdraw_fund_history" />
+    <fragment
+        android:id="@+id/nav_transaction_history"
+        android:name="com.rkkalyan.app.ui.home.fragment.transactionhistory.view.TransactionHistoryFragment"
+        android:label="Transaction History"
+        tools:layout="@layout/fragment_transaction_history" />
+    <fragment
+        android:id="@+id/nav_paytm"
+        android:name="com.rkkalyan.app.ui.home.fragment.paytm.view.PaytmFragment"
+        android:label="Paytm Upi"
+        tools:layout="@layout/fragment_paytm" />
+    <fragment
+        android:id="@+id/nav_google_pay"
+        android:name="com.rkkalyan.app.ui.home.fragment.googlePay.view.GooglePayFragment"
+        android:label="Gpay Upi"
+        tools:layout="@layout/fragment_google_pay" />
+    <fragment
+        android:id="@+id/nav_phone_pay"
+        android:name="com.rkkalyan.app.ui.home.fragment.phonepay.view.PhonePayFragment"
+        android:label="PhonePe Upi"
+        tools:layout="@layout/fragment_phonepay" />
+    <fragment
+        android:id="@+id/nav_market_rates"
+        android:name="com.rkkalyan.app.ui.home.fragment.marketrates.view.MarketRatesFragment"
+        android:label="Game Rates"
+        tools:layout="@layout/fragment_market_rates" />
+    <fragment
+        android:id="@+id/nav_help_and_guide"
+        android:name="com.rkkalyan.app.ui.home.fragment.helpandguide.view.HelpAndGuideFragment"
+        android:label="Help and Guide"
+        tools:layout="@layout/fragment_help_and_guide" />
+
+    <fragment
+        android:id="@+id/nav_add_fund"
+        android:name="com.rkkalyan.app.ui.home.fragment.addfunds.view.AddFundsFragment"
+        android:label="Add  Balance"
+        tools:layout="@layout/fragment_add_funds" />
+
+    <fragment
+        android:id="@+id/nav_bank_detail"
+        android:name="com.rkkalyan.app.ui.home.fragment.bankDetail.BankDetailFragment"
+        android:label="Bank Detail"
+        tools:layout="@layout/fragment_bank_detail" />
+
+    <fragment
+        android:id="@+id/nav_notification"
+        android:name="com.rkkalyan.app.ui.home.fragment.notification.view.NotificationFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notification" />
+
+</navigation>

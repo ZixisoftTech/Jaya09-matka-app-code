@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/_5sdp"
+    android:layout_marginBottom="@dimen/_5sdp">
+
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_12sdp"
+        app:cardBackgroundColor="@color/home_card_color"
+        app:cardCornerRadius="@dimen/_10sdp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/home_stroke_color"
+        app:strokeWidth="@dimen/_1sdp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/marketImage"
+                android:layout_width="@dimen/_37sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_centerVertical="true"
+                android:layout_gravity="center"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:src="@drawable/ic_copy_2" />
+
+            <RelativeLayout
+                android:id="@+id/linearLayoutFirst"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_toStartOf="@+id/playImageView"
+                android:layout_toEndOf="@+id/marketImage"
+                android:layout_marginTop="@dimen/_8sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:gravity="center"
+                    android:text="RUDRAKSH MORNING"
+                    android:textAppearance="@style/BoldFont13"
+                    android:textColor="@color/market_name_color" />
+
+                <TextView
+                    android:id="@+id/textView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/name"
+                    android:layout_marginTop="@dimen/_1sdp"
+                    android:layout_gravity="center"
+                    android:layout_centerHorizontal="true"
+                    android:text="136 - 01 - 579"
+                    android:textAppearance="@style/BoldFont12"
+                    android:textColor="@color/market_number_color" />
+
+
+                <LinearLayout
+                    android:id="@+id/timeRelativeLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_below="@+id/textView"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/openingTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Open : 10:00 AM"
+                        android:textAppearance="@style/BoldFont9"
+                        android:textColor="@color/market_name_color" />
+
+                    <TextView
+                        android:id="@+id/closeTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/_3sdp"
+                        android:text="Close : 11:00 AM"
+                        android:textAppearance="@style/BoldFont9"
+                        android:textColor="@color/market_name_color" />
+
+                </LinearLayout>
+
+
+
+
+
+            </RelativeLayout>
+
+            <ImageView
+                android:id="@+id/playImageView"
+                android:layout_width="@dimen/_37sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_gravity="center"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:src="@drawable/ic_video_grey" />
+
+        </RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+</RelativeLayout>

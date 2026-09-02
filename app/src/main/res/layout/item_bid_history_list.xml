@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/materialCardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_18sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="@dimen/_6sdp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/black"
+        app:strokeWidth="@dimen/_2sdp">
+
+        <RelativeLayout
+            android:id="@+id/contentRelativeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_12sdp"
+            android:layout_marginBottom="@dimen/_12sdp">
+
+            <TextView
+                android:id="@+id/dateTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:letterSpacing="0"
+                android:paddingTop="@dimen/_10sdp"
+                android:text="26-08-2022"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/orderModeTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/dateTextView"
+                android:letterSpacing="0"
+                android:text="Market Name -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/orderModeDescriptionTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/dateTextView"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:layout_toEndOf="@+id/orderModeTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="Market Name"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/customerNameTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/orderModeDescriptionTextView"
+                android:letterSpacing="0"
+                android:text="Type -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/customerNameDefineTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/orderModeDescriptionTextView"
+                android:layout_marginStart="@dimen/_4sdp"
+                android:layout_marginEnd="@dimen/_2sdp"
+                android:layout_toStartOf="@+id/phoneNumberTextView"
+                android:layout_toEndOf="@+id/customerNameTextView"
+                android:gravity="center_vertical"
+                android:letterSpacing="0"
+                android:text="5th “A”"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/phoneNumberTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/orderModeDescriptionTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_toStartOf="@+id/phoneNumberDefineTextView"
+                android:letterSpacing="0"
+                android:text="Session -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/phoneNumberDefineTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/orderModeDescriptionTextView"
+                android:layout_alignParentEnd="true"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+
+            <TextView
+                android:id="@+id/emailTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/customerNameDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Bid Point -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/emailDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/customerNameDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/emailTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/singleDigitTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/emailDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Single Digit - "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/singleDigitDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/emailDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/singleDigitTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/doubleDigitTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/singleDigitDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Double Digit - "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/doubleDigitDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/singleDigitDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/doubleDigitTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/bidPointTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/doubleDigitDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Single Pana -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/bidPointDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/doubleDigitDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/bidPointTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/doublePanaTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/bidPointDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Double Pana -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/doublePanaDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/bidPointDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/doublePanaTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/triplePanaTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/doublePanaDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Triple Pana -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/triplePanaDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/doublePanaDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/triplePanaTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/openPanaTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/triplePanaDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Open Pana -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/openPanaDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/triplePanaDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/openPanaTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/closeDigitTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/openPanaDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Close Digit -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/closeDigitDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/openPanaDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/closeDigitTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/closePanaTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/closeDigitDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Close Pana -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/closePanaDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/closeDigitDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/closePanaTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/openDigitTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/closePanaDefineTextView"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:letterSpacing="0"
+                android:text="Open Digit -"
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/openDigitDefineTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/closePanaDefineTextView"
+                android:layout_marginStart="@dimen/_3sdp"
+                android:layout_toEndOf="@+id/openDigitTextView"
+                android:justificationMode="inter_word"
+                android:letterSpacing="0"
+                android:text="class "
+                android:textAppearance="@style/MediumFont12"
+                android:textColor="@color/black" />
+
+
+        </RelativeLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+</LinearLayout>

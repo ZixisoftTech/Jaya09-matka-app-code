@@ -1,0 +1,185 @@
+<resources>
+<!--    <string name="app_name">RK KALYAN</string>-->
+    <string name="app_name">JAYA 09</string>
+    <!-- LoginActivity Validation -->
+    <string name="phone_number_or_email_message_one">Please enter Phone number or Email</string>
+    <string name="password_message_one">Please enter password</string>
+    <string name="password_message_two">Password length should not be less than 8 characters</string>
+    <string name="password_message_three">Password length should not be greater than 20 characters</string>
+    <string name="password_message_four">Password must contain 1 or more Capital letter</string>
+    <string name="password_message_five">Password must contain 1 or more Small letter</string>
+    <string name="password_message_six">Password must contain 1 or more digit characters</string>
+    <string name="password_message_seven">Password must contain 1 or more special characters</string>
+    <string name="password_message_eight">white spaces don’t allowed</string>
+    <!-- ChangePasswordActivity Validation -->
+    <string name="confirm_password_message_one">Please enter confirm password</string>
+    <string name="confirm_password_message_two">Confirm password length should not be less than 8 characters</string>
+    <string name="confirm_password_message_three">Password and Confirm password not match</string>
+    <!-- basic used in apps-->
+    <string name="empty_error">This field can\'t be empty.!</string>
+    <string name="invalid_email">Invalid Email Id</string>
+    <string name="enter_ten_digits_number">Enter 10 digits Mobile Number</string>
+    <string name="valid_number">Enter Valid Mobile Number.</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="exit_msg">Are you sure you want to exit?</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="password_not_match">Password and Confirm Password does not match.</string>
+    <string name="alert">Alert!!</string>
+    <string name="aadhaar_valid">Please enter valid Aadhaar number!!</string>
+    <string name="pan_card_valid">Please enter valid PAN number!!</string>
+    <string name="ifsc_valid">Please enter valid IFSC!!</string>
+    <string name="account_valid">Please enter valid Account Number!!</string>
+    <string name="enable_permission">Enable permission Manually</string>
+    <string name="amount_valid">amount value</string>
+    <string name="email_message_one">"Enter Email "</string>
+    <string name="email_message_two">Please enter valid email</string>
+    <string name="email_password_one">"Enter Password "</string>
+    <string name="enter_your_email_address_format">Enter Your Email Address In Right Format</string>
+    <string name="enter_your_password_format">Enter Your Password In Right Format</string>
+
+
+    <string name="Enter_valid_email">"Enter Valid Email"</string>
+    <string name="phone_number_message_one">Please enter your phone number</string>
+    <string name="phone_number_message_two">Please enter valid phone number</string>
+    <string name="resend_otp">Resend Otp</string>
+    <string name="something_went_wrong_please_try_again">Something went wrong please try again</string>
+    <string name="please_wait">Please Wait</string>
+    <string name="your_account_is_currently_not_active">Your account is currently not active</string>
+    <string name="claim">Claim</string>
+    <string name="logout">Logout</string>
+    <string name="enter_referral_code">Enter Referral Code</string>
+    <string name="referral_optional">Referral (optional*)</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="user_name">User Name</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="needs_permission">Needs Pemission</string>
+    <string name="drawer_open">Drawer Open</string>
+    <string name="drawer_close">Drawer Close</string>
+    <!--<end-->
+    <!-- Field Validation -->
+    <string name="invoice_no_message_one">Please enter invoice number</string>
+    <string name="thanks_you_for_taking_time_to_give_us_your_feedback_filling_up_this_short_feedback_form_below_we_highly_value_your_opinions">Thanks you for taking time to give us your feedback filling up this short feedback form below we highly value your opinions</string>
+    <string name="customer_name_message_one">Please enter customer name</string>
+    <string name="installer_name_message_one">Please enter installer name</string>
+    <string name="installation_detail_update">Installation Detail Update</string>
+    <!--LoginActivity-->
+    <string name="hi">Hi</string>
+    <string name="welcome">Welcome</string>
+    <string name="login">Login</string>
+    <string name="please_sign_in_to_continue">Please sign in to continue</string>
+    <string name="don_t_have_an_account">Don’t have an account?</string>
+    <string name="enter_otp_sent_your_number">Enter OTP Sent Your Number</string>
+    <string name="register_step_two_link_resend_code">Resend Code</string>
+    <string name="register_step_two_label_did_not_get_the_code">Didn’t get the code?</string>
+    <string name="register_step_two_label_resend_code_in">Resend code in</string>
+    <string name="register_step_two_error_otp_one">Please enter the verification code</string>
+    <string name="register_step_two_error_otp_two">You have entered an incorrect verification code</string>
+    <string name="already_registered">Already have a account?</string>
+    <string name="sign_in">Sign in</string>
+    <string name="not_registered_yet">Not Registered Yet?</string>
+    <string name="registered_here">Register Here</string>
+    <string name="get_otp">Get Otp</string>
+    <string name="verify_otp_label_resend_code_in">Resend code in</string>
+    <string name="verify_otp_label_resend_timer">30s</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="add">Add</string>
+    <string name="gali_disawar">Gali : Disawar</string>
+    <string name="starline_games">StarLine Games</string>
+    <string name="mobile_number">Mobile Number</string>
+    <string name="password">Password</string>
+    <string name="forget_password">Forget Password?</string>
+    <string name="create_new_account">Create New Account</string>
+    <string name="ic_back">ic_back</string>
+    <string name="hello">Hello</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="enter_otp_sent_to_your_number">Enter OTP Sent to Your Number</string>
+    <string name="resend_code">Resend Code</string>
+    <string name="verify_mobile_number">Verify Mobile Number</string>
+    <string name="nav_header_subtitle">0987654321</string>
+    <string name="nav_header_title">Adwerd Shwn</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">My Profile</string>
+    <string name="menu_slideshow">Add Funds</string>
+    <string name="menu_slideshows">Bid History</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="withdraw_funds">Withdraw Funds</string>
+    <string name="withdraw_fundss">Win History</string>
+    <string name="manage_paytm_details">Manage Paytm Details</string>
+    <string name="manage_gpay_details">Manage GPay Details</string>
+    <string name="manage_phonepe_details">Manage PhonePay Details</string>
+    <string name="market_rates">Market Rates</string>
+    <string name="help_and_guide">Help and Guide</string>
+    <string name="share_our_app">Share our App</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="name">Name</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="enter_new_password">Enter New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="enter_confirm_new_password">Enter Confirm New Password</string>
+    <string name="enter_current_password">Enter current Password</string>
+    <string name="enter_points_to_withdraw">Enter Points to Withdraw</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="sridevi_night">SRIDEVI NIGHT</string>
+    <string name="date">Date</string>
+    <string name="choose_session">Choose Session</string>
+    <string name="submit">Submit</string>
+    <string name="add_balance">Add Balance</string>
+    <!--End-->
+
+    <string name="login_register_error_phone_number_one">Please enter your phone number</string>
+    <string name="login_register_error_phone_number_two">Please enter valid phone number</string>
+    <string name="login_error_password_message_one">Please enter password</string>
+    <string name="login_error_password_message_two">Password length should not be less than 8 characters</string>
+    <string name="login_error_password_message_three">Password length should not be greater than 20 characters</string>
+    <string name="login_error_password_message_four">Password must contain 1 or more Capital letter</string>
+    <string name="login_error_password_message_five">Password must contain 1 or more Small letter</string>
+    <string name="login_error_password_message_six">Password must contain 1 or more digit characters</string>
+    <string name="login_error_password_message_seven">Password must contain 1 or more special characters</string>
+    <string name="login_error_password_message_eight">white spaces don’t allowed</string>
+    <string name="change_password">Change Password</string>
+
+
+    <!-- Other -->
+    <string name="default_notification_channel_id">rk_kalyan_channel_id</string>
+    <string name="default_notification_channel_name">find_my_cylinder_channel_name</string>
+    <string name="whatsapp_have_not_been_installed">WhatsApp is not been Insatalled</string>
+
+
+    <string name="single_digit">Single Digit</string>
+    <string name="jodi_digit">Jodi Digit</string>
+    <string name="single_panna">Single Panna</string>
+    <string name="double_panna">Double Panna</string>
+    <string name="triple_panna">Triple Panna</string>
+    <string name="half_sangam">Half Sangam</string>
+    <string name="full_sangam">Full Sangam</string>
+    <string name="withdrawal">Withdrawal</string>
+    <string name="search_game_here">Search game here</string>
+    <string name="right_digit">Right Digit</string>
+    <string name="left_digit">Left Digit</string>
+    <string name="play">Play</string>
+    <string name="year">Year</string>
+    <string name="no_data_found">No Data Found</string>
+    <string name="market_closed">Market Closed</string>
+    <string name="bank_name">Bank Name</string>
+    <string name="bank_account_number">Bank Account Number</string>
+    <string name="ifsc_code">IFSC Code</string>
+    <string name="bank_address">Bank Address</string>
+    <string name="add_details">Add Details</string>
+    <string name="bank_detail">Bank Detail</string>
+    <string name="select_bank">Select Bank</string>
+
+
+    <!-- Bottom Navigation -->
+    <string name="bottom_nav_my_bids">My Bids</string>
+    <string name="bottom_nav_passbook">Passbook</string>
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_fund">Fund</string>
+    <string name="bottom_nav_chat">Chat</string>
+
+</resources>

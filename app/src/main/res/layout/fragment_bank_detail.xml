@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.home.fragment.bankDetail.BankDetailFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/userNameTextInputLayout"
+        style="@style/TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_20sdp"
+        android:hint="@string/customer_name_message_one"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        app:endIconCheckable="true"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:errorIconDrawable="@null"
+        app:startIconDrawable="@drawable/ic_signup_user"
+        app:startIconTint="#1A2058">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/userNameTextInputEditText"
+            style="@style/TextInputEditText"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="text"
+            android:lineSpacingExtra="0dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/colorHeadingTextView" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/bankNameTextInputLayout"
+        style="@style/TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:hint="@string/bank_name"
+        android:layout_below="@+id/userNameTextInputLayout"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        app:endIconCheckable="true"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:errorIconDrawable="@null">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/bankNameTextInputEditText"
+            style="@style/TextInputEditText"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="text"
+            android:lineSpacingExtra="0dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/colorHeadingTextView" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/bankAccountNumberTextInputLayout"
+        style="@style/TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:hint="@string/bank_account_number"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        android:layout_below="@+id/bankNameTextInputLayout"
+        app:endIconCheckable="true"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:errorIconDrawable="@null">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/bankAccountNumberTextInputEditText"
+            style="@style/TextInputEditText"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="number"
+            android:lineSpacingExtra="0dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/colorHeadingTextView" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/ifscCodeTextInputLayout"
+        style="@style/TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:hint="@string/ifsc_code"
+        android:layout_below="@+id/bankAccountNumberTextInputLayout"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        app:endIconCheckable="true"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:errorIconDrawable="@null">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/ifscCodeTextInputEditText"
+            style="@style/TextInputEditText"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="textPersonName"
+            android:lineSpacingExtra="0dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/colorHeadingTextView" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/bankAddressTextInputLayout"
+        style="@style/TextInputLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:hint="@string/bank_address"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="0dp"
+        app:endIconCheckable="true"
+        android:layout_below="@+id/ifscCodeTextInputLayout"
+        app:endIconMode="clear_text"
+        app:errorEnabled="false"
+        app:errorIconDrawable="@null">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/bankAddressTextInputEditText"
+            style="@style/TextInputEditText"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:includeFontPadding="false"
+            android:inputType="textPersonName"
+            android:lineSpacingExtra="0dp"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/colorHeadingTextView" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <Button
+        android:id="@+id/loginButton"
+        style="@style/UnElevatedFilledButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/bankAddressTextInputLayout"
+        android:layout_marginHorizontal="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        android:text="@string/add_details"
+        android:textAppearance="@style/MediumFont18" />
+
+        </RelativeLayout>
+    </ScrollView>
+    <include
+        android:id="@+id/progressDialog"
+        layout="@layout/please_wait_progress_bar" />
+</RelativeLayout>

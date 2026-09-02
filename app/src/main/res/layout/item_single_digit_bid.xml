@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/_4sdp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="@dimen/_20sdp"
+    app:cardElevation="@dimen/_3sdp"
+    app:cardPreventCornerOverlap="false"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/_4sdp">
+
+        <TextView
+            android:id="@+id/digitTextView"
+            android:layout_width="@dimen/_32sdp"
+            android:layout_height="@dimen/_32sdp"
+            android:background="@drawable/bg_digit_circle"
+            android:gravity="center"
+            android:letterSpacing="0"
+            android:text="1"
+            android:textAppearance="@style/BoldFont16"
+            android:textColor="@color/white" />
+
+        <EditText
+            android:id="@+id/pointsEditText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:layout_marginEnd="@dimen/_6sdp"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="Enter Points"
+            android:imeOptions="actionNext"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="5"
+            android:cursorVisible="true"
+            android:textCursorDrawable="@drawable/bg_green_cursor"
+            android:maxLines="1"
+            android:paddingTop="@dimen/_6sdp"
+            android:paddingBottom="@dimen/_6sdp"
+            android:singleLine="true"
+            android:textAppearance="@style/MediumFont14"
+            android:textColor="@color/colorHeadingTextView"
+            android:textColorHint="#9E9E9E" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

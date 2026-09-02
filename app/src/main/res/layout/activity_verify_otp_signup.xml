@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/verifyOtpActivity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.verifyOtpAfterSignUP.view.VerifyOtpSignUpActivity">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/appLionImageView"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_162sdp"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/login_image"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/guidelineHorizontalTop" />
+
+            <ImageView
+                android:id="@+id/appIconImage"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_100sdp"
+                android:layout_below="@+id/appLionImageView"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="-60dp"
+                android:src="@drawable/app_logo" />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/appIconImage"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:orientation="vertical"
+                android:paddingVertical="@dimen/_12sdp">
+
+                <TextView
+                    android:id="@+id/hiTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_20sdp"
+                    android:letterSpacing="0"
+                    android:text="@string/enter_otp_sent_your_number"
+                    android:textAppearance="@style/MediumFont24"
+                    android:textColor="@color/colorHint" />
+
+
+                <com.library.pinview.PinView
+                    android:id="@+id/pinEntryEditText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:cursorVisible="true"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:hint="____"
+                    android:includeFontPadding="false"
+                    android:inputType="number"
+                    android:lineSpacingExtra="0dp"
+                    android:textAppearance="@style/MediumFont12"
+                    android:textColor="@color/pin_view_text_colors"
+                    app:cursorColor="@color/pin_view_line_selected"
+                    app:cursorWidth="@dimen/_1sdp"
+                    app:itemCount="4"
+                    app:itemHeight="@dimen/_55sdp"
+                    app:itemRadius="@dimen/_8sdp"
+                    app:itemSpacing="@dimen/_10sdp"
+                    app:itemWidth="@dimen/_55sdp"
+                    app:lineColor="@color/pin_view_line_colors"
+                    app:lineWidth="@dimen/_1sdp"
+                    app:viewType="rectangle" />
+
+
+                <TextView
+                    android:id="@+id/reSendCodeLinkOrTimerTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_30sdp"
+                    android:background="@drawable/link_background"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:layout_marginTop="@dimen/_22sdp"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:padding="@dimen/_5sdp"
+                    android:text="@string/register_step_two_link_resend_code"
+                    android:textAppearance="@style/MediumFont12"
+                    android:textColor="@color/loginMobileTextViewColor"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/continueButton"
+                    style="@style/UnElevatedFilledButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_gravity="end"
+                    android:layout_marginHorizontal="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:background="@drawable/button_drawable"
+                    android:text="@string/verify_mobile_number"
+                    android:textAppearance="@style/MediumFont15"
+                    app:backgroundTint="@null"
+                    app:icon="@drawable/ic_arrow_1"
+                    android:textAllCaps="true"
+                    app:iconGravity="textEnd"
+                    app:iconTint="@color/white" />
+
+
+            </LinearLayout>
+
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="@dimen/_15sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_end="0dp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="@dimen/_12sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalEnd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_end="@dimen/_12sdp" />
+        </RelativeLayout>
+
+    </ScrollView>
+
+
+    <include
+        android:id="@+id/progressDialog"
+        layout="@layout/please_wait_progress_bar" />
+</RelativeLayout>

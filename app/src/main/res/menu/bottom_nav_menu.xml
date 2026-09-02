@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_bottom_my_bids"
+        android:icon="@drawable/mybids"
+        android:title="@string/bottom_nav_my_bids" />
+    <item
+        android:id="@+id/nav_bottom_passbook"
+        android:icon="@drawable/passbook"
+        android:title="@string/bottom_nav_passbook" />
+    <item
+        android:id="@+id/nav_bottom_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/bottom_nav_home" />
+    <item
+        android:id="@+id/nav_bottom_fund"
+        android:icon="@drawable/fund"
+        android:title="@string/bottom_nav_fund" />
+    <item
+        android:id="@+id/nav_bottom_chat"
+        android:icon="@drawable/chat"
+        android:title="@string/bottom_nav_chat" />
+</menu>

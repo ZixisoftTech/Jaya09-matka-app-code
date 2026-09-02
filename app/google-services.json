@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322897831661",
+    "project_id": "jaya-09",
+    "storage_bucket": "jaya-09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322897831661:android:1d3a11c836648861234ee4",
+        "android_client_info": {
+          "package_name": "com.rkkalyan.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtAK9FHAXk9Y_4siVDzT67ipcSTstYxyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

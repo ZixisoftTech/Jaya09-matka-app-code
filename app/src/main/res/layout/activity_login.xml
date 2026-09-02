@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/loginConstraintLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/main_background"
+    android:orientation="vertical"
+    tools:context=".ui.login.view.LoginActivity">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true"
+        android:overScrollMode="never">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/appLionImageView"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_162sdp"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/login_image"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/guidelineHorizontalTop" />
+
+            <ImageView
+                android:id="@+id/appIconImage"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_100sdp"
+                android:layout_below="@+id/appLionImageView"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="-60dp"
+                android:src="@drawable/app_logo" />
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/appIconImage"
+                android:layout_marginTop="@dimen/_12sdp"
+                android:orientation="vertical"
+                android:paddingVertical="@dimen/_12sdp">
+
+                <TextView
+                    android:id="@+id/hiTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_20sdp"
+                    android:letterSpacing="0"
+                    android:text="@string/login"
+                    android:textAppearance="@style/MediumFont24"
+                    android:textColor="@color/colorHint" />
+
+                <TextView
+                    android:id="@+id/createNewAccountButton2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_20sdp"
+                    android:letterSpacing="0"
+                    android:text="@string/please_sign_in_to_continue"
+                    android:textAppearance="@style/RegularFont16"
+                    android:textColor="@color/opt_color" />
+
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/mobileNumberTextInputLayout"
+                    style="@style/TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:hint="@string/mobile_number"
+                    android:includeFontPadding="false"
+                    android:lineSpacingExtra="0dp"
+                    app:endIconCheckable="true"
+                    app:endIconMode="clear_text"
+                    app:errorEnabled="false"
+                    app:errorIconDrawable="@null"
+                    app:startIconDrawable="@drawable/ic_call_login"
+                    app:startIconTint="#19377d">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/mobileNumberTextInputEditText"
+                        style="@style/TextInputEditText"
+                        android:importantForAutofill="no"
+                        android:includeFontPadding="false"
+                        android:inputType="number"
+                        android:lineSpacingExtra="0dp"
+                        android:maxLength="10"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHeadingTextView" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/passwordTextInputLayout"
+                    style="@style/TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:hint="@string/password"
+                    android:includeFontPadding="false"
+                    android:lineSpacingExtra="0dp"
+                    app:errorEnabled="false"
+                    app:errorIconDrawable="@null"
+                    app:passwordToggleEnabled="true"
+                    app:startIconDrawable="@drawable/ic_login_password"
+                    app:startIconTint="#19377d">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/passwordTextInputEditText"
+                        style="@style/TextInputEditText"
+                        android:includeFontPadding="false"
+                        android:inputType="textPassword"
+                        android:lineSpacingExtra="0dp"
+                        android:maxLines="1"
+                        android:singleLine="true"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHeadingTextView" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+                <TextView
+                    android:id="@+id/forgetTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center"
+                    android:background="@drawable/link_background"
+                    android:letterSpacing="0"
+                    android:paddingVertical="@dimen/_8sdp"
+                    android:text="@string/forget_password"
+                    android:textAppearance="@style/RegularFont13"
+                    android:textColor="@color/colorPrimary" />
+
+
+                <Button
+                    android:id="@+id/loginButton"
+                    style="@style/UnElevatedFilledButton"
+                    android:layout_width="@dimen/_110sdp"
+                    android:layout_height="@dimen/_40sdp"
+                    android:layout_gravity="end"
+                    android:layout_marginHorizontal="@dimen/_20sdp"
+                    android:layout_marginTop="@dimen/_20sdp"
+                    android:background="@drawable/button_drawable"
+                    android:text="@string/login"
+                    android:textAppearance="@style/MediumFont15"
+                    app:backgroundTint="@null"
+                    app:icon="@drawable/ic_arrow_1"
+                    app:iconGravity="textEnd"
+                    app:iconTint="@color/white" />
+
+                <LinearLayout
+                    android:id="@+id/linearLayout1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="@dimen/_15sdp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:letterSpacing="0"
+                        android:text="@string/don_t_have_an_account"
+                        android:textAppearance="@style/MediumFont14"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        android:id="@+id/createNewAccountButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/link_background"
+                        android:letterSpacing="0"
+                        android:padding="@dimen/_8sdp"
+                        android:text="@string/sign_up"
+                        android:textAppearance="@style/MediumFont14"
+                        android:textColor="@color/loginSignColor" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_begin="@dimen/_15sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineHorizontalBottom"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_end="0dp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalStart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_begin="@dimen/_12sdp" />
+
+            <androidx.constraintlayout.widget.Guideline
+                android:id="@+id/guidelineVerticalEnd"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintGuide_end="@dimen/_12sdp" />
+        </RelativeLayout>
+
+    </ScrollView>
+
+    <include
+        android:id="@+id/progressDialog"
+        layout="@layout/please_wait_progress_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true" />
+</RelativeLayout>
+

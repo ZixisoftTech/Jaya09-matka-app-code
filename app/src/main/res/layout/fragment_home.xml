@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragmentHome"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary">
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- ===== FIXED / STICKY TOP SECTION — does NOT scroll ===== -->
+        <com.smarteist.autoimageslider.SliderView
+            android:visibility="gone"
+            android:id="@+id/imageSlider"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_120sdp"
+            android:layout_marginHorizontal="@dimen/_8sdp"
+            android:layout_marginTop="@dimen/_15sdp"
+            app:sliderAutoCycleDirection="back_and_forth"
+            app:sliderAutoCycleEnabled="true"
+            app:sliderIndicatorEnabled="true"
+            app:sliderIndicatorGravity="center_horizontal|bottom"
+            app:sliderIndicatorMargin="@dimen/_10sdp"
+            app:sliderIndicatorOrientation="horizontal"
+            app:sliderIndicatorPadding="@dimen/_3sdp"
+            app:sliderIndicatorRadius="@dimen/_2sdp"
+            app:sliderIndicatorSelectedColor="@color/colorSecondary"
+            app:sliderIndicatorUnselectedColor="#FAA5A4A4"
+            app:sliderScrollTimeInSec="3"
+            app:sliderStartAutoCycle="true" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_6sdp"/>
+
+        <TextView
+            android:id="@+id/marqueeTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textAlignment="center"
+            android:singleLine="true"
+            android:ellipsize="marquee"
+            android:marqueeRepeatLimit="marquee_forever"
+            android:scrollHorizontally="true"
+            android:focusable="true"
+            android:focusableInTouchMode="true"
+            android:textSize="@dimen/_17sdp"
+            android:textStyle="bold"
+            tools:text="ddddd"
+            android:textAppearance="@style/MediumFont12"
+            android:textColor="@color/home_brown_color2" />
+
+        <LinearLayout
+            android:id="@+id/linearLayoutNumbers1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:background="@drawable/bg_home_four_option"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/_8sdp"
+            android:visibility="visible"
+            android:weightSum="4">
+
+            <!-- THIRD OPTION -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/thirdAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_16sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/_4sdp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_24sdp"
+                        android:maxHeight="@dimen/_24sdp"
+                        android:minHeight="@dimen/_24sdp"
+                        android:src="@drawable/ic__054918_bx_rupee_icon__6__1"
+                        app:tint="@color/black" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_4sdp" />
+
+                    <TextView
+                        android:id="@+id/thirdAttachmentTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:ellipsize="none"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="8sp"
+                        android:autoSizeMaxTextSize="12sp"
+                        android:autoSizeStepGranularity="1sp"
+                        android:text="@string/add"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHint" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- FOURTH OPTION - WITHDRAWAL -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/fourthAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_16sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/_4sdp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_24sdp"
+                        android:maxHeight="@dimen/_24sdp"
+                        android:minHeight="@dimen/_24sdp"
+                        android:src="@drawable/ic__054918_bx_rupee_icon__6__1"
+                        app:tint="@color/black" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_4sdp" />
+
+                    <TextView
+                        android:id="@+id/fourthAttachmentTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:ellipsize="none"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="8sp"
+                        android:autoSizeMaxTextSize="12sp"
+                        android:autoSizeStepGranularity="1sp"
+                        android:text="@string/withdrawal"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHint" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- WHATSAPP OPTION -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/whatsAppAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_4sdp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_16sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/_4sdp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_24sdp"
+                        android:maxHeight="@dimen/_24sdp"
+                        android:minHeight="@dimen/_24sdp"
+                        android:src="@drawable/ic_whatsapp"
+                        app:tint="@color/home_brown_color2" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_4sdp" />
+
+                    <TextView
+                        android:id="@+id/whatsAppAttachmentTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:ellipsize="none"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="8sp"
+                        android:autoSizeMaxTextSize="12sp"
+                        android:autoSizeStepGranularity="1sp"
+                        android:text="WhatsApp"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHint" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- CALL OPTION -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/callAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_16sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/_4sdp">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_24sdp"
+                        android:maxHeight="@dimen/_24sdp"
+                        android:minHeight="@dimen/_24sdp"
+                        android:src="@drawable/phone" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/_4sdp" />
+
+                    <TextView
+                        android:id="@+id/callAttachmentTextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:singleLine="true"
+                        android:ellipsize="none"
+                        android:autoSizeTextType="uniform"
+                        android:autoSizeMinTextSize="8sp"
+                        android:autoSizeMaxTextSize="12sp"
+                        android:autoSizeStepGranularity="1sp"
+                        android:text="Call"
+                        android:textAppearance="@style/MediumFont12"
+                        android:textColor="@color/colorHint" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:alignmentMode="alignMargins"
+            android:columnCount="2"
+            android:columnOrderPreserved="false"
+            android:orientation="horizontal"
+            android:rowCount="2"
+            android:visibility="gone">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/firstAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_38sdp"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_10sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <TextView
+                    android:id="@+id/firstAttachmentTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_vertical"
+                    android:letterSpacing="0"
+                    android:text="@string/gali_disawar"
+                    android:textAppearance="@style/MediumFont12"
+                    android:textColor="@color/colorHint" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/secondAttachmentButton"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_38sdp"
+                android:layout_rowWeight="1"
+                android:layout_columnWeight="1"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                app:cardBackgroundColor="@color/home_card_color"
+                app:cardCornerRadius="@dimen/_10sdp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/home_stroke_color"
+                app:strokeWidth="@dimen/_1sdp">
+
+                <TextView
+                    android:id="@+id/secondAttachmentTextView"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center_vertical"
+                    android:letterSpacing="0"
+                    android:text="@string/starline_games"
+                    android:textAppearance="@style/MediumFont12"
+                    android:textColor="@color/colorHint" />
+            </com.google.android.material.card.MaterialCardView>
+        </GridLayout>
+
+        <!-- ===== SCROLLABLE LIST — fills remaining space, scrolls on its own ===== -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/homeRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingTop="@dimen/_5sdp" />
+
+    </LinearLayout>
+
+    <!-- ===== PROGRESS OVERLAY — floats on top, centered ===== -->
+    <include
+        android:id="@+id/progressDialog"
+        layout="@layout/please_wait_progress_bar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center" />
+
+</FrameLayout>
