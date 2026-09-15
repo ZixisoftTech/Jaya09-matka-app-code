@@ -10,9 +10,9 @@ ext {
     ]
 
     debugServer = [
-            devBaseUrl: "\"https://zixisoft.com/matka-new/api/\"",
+            devBaseUrl: "\"https://jaya09.cloud/api/\"",
     ]
     releaseServer = [
-            prodBaseUrl: "\"https://zixisoft.com/matka-new/api/\"",
+            prodBaseUrl: "\"https://jaya09.cloud/api/\"",
     ]
 }
